@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillcorner-events-check"
+version = "0.1.0"
+description = "Check that a SkillCorner open-data match file, dynamic events CSV and phases of play agree with each other and the documented rules."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["sports-analytics", "football", "soccer", "skillcorner", "event-data", "validator", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+skillcorner-events-check = "skillcorner_events_check.__main__:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/skillcorner-events-check"
+Repository = "https://github.com/bde-labs/skillcorner-events-check"
+Issues = "https://github.com/bde-labs/skillcorner-events-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["skillcorner_events_check*"]

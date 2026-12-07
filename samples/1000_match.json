@@ -1,0 +1,46 @@
+{
+  "id": 1000,
+  "home_team": {
+    "id": 11
+  },
+  "away_team": {
+    "id": 22
+  },
+  "date_time": "2025-01-01T00:00:00Z",
+  "match_periods": [
+    {
+      "period": 1,
+      "start_frame": 10,
+      "end_frame": 110,
+      "duration_frames": 100,
+      "duration_minutes": 0.17
+    },
+    {
+      "period": 2,
+      "start_frame": 120,
+      "end_frame": 220,
+      "duration_frames": 100,
+      "duration_minutes": 0.17
+    }
+  ],
+  "home_team_side": [
+    "left_to_right",
+    "right_to_left"
+  ],
+  "players": [
+    {
+      "id": 101
+    },
+    {
+      "id": 102
+    },
+    {
+      "id": 201
+    },
+    {
+      "id": 202
+    }
+  ],
+  "pitch_length": 105,
+  "pitch_width": 68
+}
