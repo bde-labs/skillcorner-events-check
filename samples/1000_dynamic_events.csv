@@ -1,0 +1,7 @@
+event_id,match_id,frame_start,frame_end,frame_physical_start,time_start,time_end,duration,period,attacking_side,event_type,player_id,team_id,x_start,y_start,x_end,y_end,associated_player_possession_event_id,associated_player_possession_frame_start,associated_player_possession_frame_end,event_subtype
+1_0,1000,20,30,,00:01.0,00:02.0,1.0,1,left_to_right,player_possession,101,11,0.5,1.5,2.0,3.0,,,,x
+2_0,1000,22,40,,00:01.2,00:03.0,1.8,1,left_to_right,off_ball_run,102,11,1.0,-2.0,8.0,-4.0,1_0,20,,x
+3_0,1000,25,28,,00:01.5,00:01.8,0.3,1,left_to_right,passing_option,101,11,3.0,4.0,3.5,4.5,1_0,20,,x
+4_0,1000,26,30,24,00:01.4,00:02.0,0.6,1,right_to_left,on_ball_engagement,201,22,-1.0,0.0,-1.5,0.5,1_0,20,30,x
+5_0,1000,130,140,,45:01.0,45:02.0,1.0,2,left_to_right,player_possession,202,22,53.0,0.0,10.0,-35.0,,,,x
+6_0,1000,135,140,135,45:01.5,45:02.0,0.5,2,right_to_left,on_ball_engagement,101,11,9.0,-1.0,9.5,-1.5,5_0,130,140,x

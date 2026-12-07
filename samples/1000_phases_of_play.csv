@@ -1,0 +1,4 @@
+index,match_id,frame_start,frame_end,time_start,time_end,duration,period,team_in_possession_id,attacking_side,phase_type
+0,1000,10,60,00:00.0,00:05.0,5.0,1,11,left_to_right,build_up
+1,1000,60,110,00:05.0,00:10.0,5.0,1,22,right_to_left,build_up
+2,1000,120,200,45:00.0,45:08.0,8.0,2,11,right_to_left,build_up
